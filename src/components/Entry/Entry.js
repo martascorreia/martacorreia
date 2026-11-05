@@ -1,27 +1,22 @@
 import React from 'react';
 import "./Entry.css";
 import "../../index.css"
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
-const Entry = ({ identification, logo, title, date, type, description, institution, startDate, endDate, icons, subEntries }) => {
+const Entry = ({ identification, subEntries, description, className = "" }) => {
 
   return (
-    <div className="Entry">
+    <div className={`Entry ${className}`}>
       <div className="entryMain">
         {identification}
       </div>
-      <div className="subEntryMain">
-        {subEntries}
-      </div>
-      {/*  < div id="icons">
-        {icons && icons.map(icon =>
-          <div>
-            <FontAwesomeIcon icon={icon.logo} />
-            <a>{icon.text}</a>
-          </div>)*/}
+      {subEntries &&
+        <div className="subEntryMain">
+          <h4 className="entryGroupTitle">Roles</h4>
+          {subEntries}
+        </div>}
       {description &&
         <div className="entryDescription">
-          <div dangerouslySetInnerHTML={{ __html: description }} />
+          {description}
         </div>
       }
     </div>

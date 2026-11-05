@@ -17,14 +17,14 @@ const SubEntry = ({ title, date, startDate, endDate }) => {
       <div className="entryMain">
         <FontAwesomeIcon className='subEntryArrowIcon' icon={faCaretRight} />
         <div className="entryMainTitle">
-          <a className="subEntryTitle">
+          <h4 className="subEntryTitle">
             {title}
-          </a>
-          <a className="entryDate">{date} {startDate &&
-            <a className="entryTime">
+          </h4>
+          <p className="entryDate">{date} {startDate &&
+            <span className="entryTime">
                {formatTimeDuration(timeYears, timeMonths)}
-            </a>}
-          </a>
+            </span>}
+          </p>
         </div>
       </div>
     </div>

@@ -17,16 +17,21 @@
   z-index: 100;
 }
 
-.headerBtns{
+.header-link{
   color: var(--dark-grey);
-  font-size: 1.5em !important;
-}
-
-.headerBtns:hover{
-  color: var(--secondary-color);
+  font-size: 1.25rem;
+  font-weight: bold;
+  padding: 10px;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
   cursor: pointer;
 }
 
-#aboutMe, #experience, #education{
-  scroll-margin: 17vh;
+.header-link:hover{
+  color: var(--secondary-color);
+}
+
+#aboutMe, #experience, #education, #projects{
+  scroll-margin-top: 110px;
 }

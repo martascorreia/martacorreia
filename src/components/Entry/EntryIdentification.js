@@ -1,7 +1,6 @@
 import React from 'react';
 import "./Entry.css";
 import "../../index.css"
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { formatTimeDuration } from '../../resources/Utils';
 
 const EntryIdentification = ({ logo, title, date, institution, type, startDate, endDate, hasSubEntries }) => {
@@ -13,25 +12,26 @@ const EntryIdentification = ({ logo, title, date, institution, type, startDate, 
 
   return (
     <div className="EntryIdentification">
-      <div className="entryLogo">
-        <img src={logo} alt="logo picture" className='entryLogoImg' />
-      </div>
+      {logo &&
+        <div className="entryLogo">
+          <img src={logo} alt={`${institution} logo`} className='entryLogoImg' loading="lazy" decoding="async" />
+        </div>}
       <div className='entryMainTitle'>
-        <a className="entryTitle">
+          <h3 className="entryTitle">
           {hasSubEntries ? institution : title}
-        </a>
+          </h3>
         {!hasSubEntries &&
-          <a className="entryInstitution">
+          <p className="entryInstitution">
             {institution}
-          </a>}
-        <a className="entryDate">{date} {startDate &&
-          <a className="entryTime">
+          </p>}
+        <p className="entryDate">{date} {startDate &&
+          <span className="entryTime">
             {formatTimeDuration(timeYears, timeMonths)}
-          </a>}
-        </a>
-        <a className="entryType">
+          </span>}
+        </p>
+        <p className="entryType">
           {type ? type : ''}
-        </a>
+        </p>
       </div>
     </div>
   );

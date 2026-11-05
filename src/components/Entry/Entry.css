@@ -33,8 +33,8 @@
   display: flex;
   flex-direction: column;
   width: 70%;
-  align-items: center;
-  gap: 20px;
+  align-items: stretch;
+  gap: 12px;
 
   @media(max-width: 570px){
     width: 90%;
@@ -70,6 +70,7 @@
   display: flex;
   flex-direction: column;
   gap: 3px;
+  flex: 1;
 
   @media(max-width: 600px){
    width: 70%;
@@ -88,7 +89,65 @@
   }
 
   @media(max-width: 600px){
-    display: none;
+    width: 90%;
+  }
+}
+
+.entryGroupTitle,
+.companyHighlights h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.entryGroupTitle {
+  align-self: stretch;
+  text-align: left;
+}
+
+.experienceEntry .subEntryMain,
+.experienceEntry .entryDescription {
+  width: 86%;
+}
+
+.companyHighlights {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.workHighlights,
+.experienceResponsibilities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.workHighlights li,
+.experienceResponsibilities li {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-left: 12px;
+  border-left: 3px solid var(--main-color);
+}
+
+.workHighlights span,
+.experienceResponsibilities span {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.methodologies {
+  margin: 0;
+}
+
+@media(max-width: 700px) {
+  .workHighlights,
+  .experienceResponsibilities {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -96,20 +155,24 @@
   color: var(--dark-grey);
   font-size: 20px;
   font-weight: bold;
+  margin: 0;
+}
+
+.entryInstitution,
+.entryDate,
+.entryType {
+  margin: 0;
 }
 
 .subEntryTitle{
   color: var(--dark-grey);
   font-size: 18px;
   font-weight: bold;
+  margin: 0;
 }
 
 .entryTime{
   font-weight: normal;
-
-  @media(max-width: 1430px){
-    display: none;
-  }
 }
 
 .entryText{

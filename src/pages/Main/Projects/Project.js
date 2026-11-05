@@ -1,35 +1,32 @@
 import React from 'react';
 import "../../../index.css"
 import "./Projects.css"
-import "@fontsource/lexend-deca";
-import Entry from "../../../components/Entry/Entry"
-import EntryIdentification from "./../../../components/Entry/EntryIdentification"
 
 function Project({ image, title, description, skills, links }) {
   return (
-    <div className="Project" id="project">
-      <div id="projectImage">
-        <img src={image} alt="logo picture" className='projectImg' />
+    <article className="Project">
+      <div className="projectImage">
+        <img src={image} alt={title} className='projectImg' loading="lazy" decoding="async" />
       </div>
-      <div id='projectTextSection'>
-        <div id="projectTitle">
+      <div className='projectTextSection'>
+        <h3 className="projectTitle">
           {title}
-        </div>
-        <div id="projectDescription">
+        </h3>
+        <p className="projectDescription">
           {description}
-        </div>
-        <div id="projectSkills">
+        </p>
+        <p className="projectSkills">
           {skills}
-        </div>
-            <div id="projectLinks">
+        </p>
+            <div className="projectLinks">
             {Object.entries(links).map(([key, url]) => (
-              <a href={url} target="_blank" rel="noopener noreferrer">
-              <button id="projectsLinkBtn">{key}</button>
+              <a key={key} href={url} target="_blank" rel="noopener noreferrer" className="projectsLinkBtn" aria-label={`${key} for ${title}`}>
+                {key}
               </a>
             ))}
           </div>
       </div>
-    </div>
+    </article>
   );
 }
 export default Project;

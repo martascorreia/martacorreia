@@ -1,19 +1,16 @@
 import React from 'react';
 import "../../../index.css"
 import "./Projects.css"
-import "@fontsource/lexend-deca";
 import Project from "./Project"
 import mcSondagem4 from "./../../../resources/images/sondagem4A.jpeg"
 import poster from "./../../../resources/images/poster.png"
 
-function Projects({ changeVisibility }) {
+function Projects() {
   return (
-    <div className="Section" id="projects">
-      <div id="titleSection" onClick={() => changeVisibility("projectsID")}>
-        PROJECTS
-      </div>
-      <div id="projectsSection" className='projectsID'>
-        <div id="smallerSection">
+    <details className="Section" id="projects" open>
+      <summary className="sectionTitle"><h2>PROJECTS</h2></summary>
+      <div className="projectsSection">
+        <div className="smallerSection">
           <Project
           image={mcSondagem4}
           title="Monte dos Castelinhos WebAR" 
@@ -26,7 +23,7 @@ function Projects({ changeVisibility }) {
           }}
           />         
         </div>
-        <div id="smallerSection">
+        <div className="smallerSection">
           <Project
           image={poster}
           title="Poster WebAR" 
@@ -39,7 +36,7 @@ function Projects({ changeVisibility }) {
           }}/>
         </div>
       </div>
-    </div>
+    </details>
   );
 }
 export default Projects;

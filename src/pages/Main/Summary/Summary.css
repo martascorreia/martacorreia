@@ -1,81 +1,81 @@
 .summaryProfile{
-  height: 100%;
-  width: 25%;  
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
-  gap: 10px;
-
-  @media(max-width: 1430px){
-    display: none;
-  }
+  gap: 12px;
+  min-width: 0;
 }
 
 .summaryImage{
-  width: 70%;
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
   border: 2px solid var(--dark-grey);
-  border-radius: 25px;
+  border-radius: 12px;
 }
 
 .summaryName{
-  font-size: 30px;
+  font-size: 20px;
   font-weight: bold;
   color: var(--dark-grey);
+  margin: 0;
+  text-align: center;
 }
 
 .summarySummary{
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 12px;
   text-align: left;
-  height: 100%;
-  width: 60%; 
   justify-content: center;
-
-  @media(max-width: 1430px){
-    text-align: center;
-    width: 80%;
-  }
+  min-width: 0;
 }
 
 .summaryTextTitle{
   color: var(--dark-grey);
-  font-size: 25px;
+  font-size: 21px;
   font-weight: bold;
+  margin: 0;
 }
 
 .summaryText{
   color: var(--dark-grey);
-  font-size: 20px;
+  font-size: 17px;
+  line-height: 1.6;
   white-space: normal;
+  margin: 0;
 }
 
 .summaryContacts{
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
-  align-items: start;
-  justify-content: center;
-  width: 25%;  
-  gap: 10px;
-  white-space: normal;
-
-  @media(max-width: 1430px){
-    width: 80%;
-  }
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  gap: 12px;
+  min-width: 0;
 }
 
 .summaryContact{
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  justify-content: start;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   text-decoration: none;
+  min-width: 0;
 
   .nav-link{
+    font-family: inherit;
     text-decoration: none;
+    overflow-wrap: anywhere;
+    text-align: left;
+  }
+
+  .nav-link[href^="mailto:"] {
+    font-size: 14px;
+    white-space: nowrap;
+    overflow-wrap: normal;
   }
 
   .nav-link:hover{
@@ -84,19 +84,63 @@
 }
 
 .summaryContactIcon{
-  font-size: 30px;
+  font-size: 20px;
   color: var(--dark-grey);
-  width: 30px;
+  width: 24px;
 }
 
 
 .summarySection{
-  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 4px 32px;
+  display: grid;
+  grid-template-columns: minmax(130px, 190px) minmax(0, 1.35fr) minmax(220px, 1fr);
   align-items: center;
-  justify-content: center;
-  gap: 2%;
+  gap: 28px;
+}
 
-  @media(max-width: 1430px){
-    flex-direction: column;
+@media(max-width: 900px) {
+  .summarySection {
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 20px;
+    padding: 4px 24px;
+  }
+
+  .summaryContacts {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media(max-width: 600px) {
+  .Section#aboutMe {
+    width: calc(100% - 24px);
+  }
+
+  .summarySection {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding: 4px 14px;
+  }
+
+  .summaryProfile {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  .summaryImage {
+    width: 72px;
+    max-width: none;
+    aspect-ratio: 1;
+    border-radius: 50%;
+  }
+
+  .summaryName {
+    text-align: left;
+  }
+
+  .summaryContacts {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

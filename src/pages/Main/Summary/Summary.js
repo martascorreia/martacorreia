@@ -1,54 +1,48 @@
 import React from 'react';
 import "../../../index.css"
 import "./Summary.css"
-import "@fontsource/lexend-deca";
 import profileImage from "./../../../resources/images/profile.jpg"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faLocationDot, faAt, faAddressCard } from "@fortawesome/free-solid-svg-icons";
+import { faAt, faAddressCard } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons';
-function Summary({ changeVisibility }) {
+function Summary() {
 
   return (
-    <div className="Section" id="aboutMe">
-      <div id="titleSection" onClick={() => changeVisibility("summaryID")}>
-        ABOUT ME
-      </div>
-      <div id="section" className='summaryID'>
+    <details className="Section" id="aboutMe" open>
+      <summary className="sectionTitle"><h2>ABOUT ME</h2></summary>
+      <div className="sectionContent">
         <div className="summarySection">
           <div className="summaryProfile">
-            <img src={profileImage} alt="profile picture" className='summaryImage' />
-            <a className='summaryName'>Marta Correia</a>
+            <img src={profileImage} alt="Marta Correia" className='summaryImage' />
+            <p className='summaryName'>Marta Correia</p>
           </div>
           <div className="summarySummary">
-            <a className='summaryTextTitle'>Hi, welcome to my website :)</a>
-            <a className='summaryText'> My name is Marta and I'm a Software Developer. I've always had a big passion for logical problems and arts,
-              so I chose Computer Science to get a good mix of the two.</a>
+            <h2 className='summaryTextTitle'>Hi, welcome to my website :)</h2>
+            <p className='summaryText'> My name is Marta and I'm a Software Developer. I've always had a big passion for logical problems and arts,
+              so I chose Computer Science to get a good mix of the two.
+            </p>
           </div>
           <div className="summaryContacts">
-            {/*<div className='summaryContact'>
-            <FontAwesomeIcon className='summaryContactIcon' icon={faLocationDot} />
-            <div>Lisbon, Portugal</div>
-          </div>*/}
             <div className='summaryContact'>
-              <FontAwesomeIcon className='summaryContactIcon' icon={faAt} />
-              <div>correiamarta2@gmail.com</div>
+              <FontAwesomeIcon className='summaryContactIcon' icon={faAt} aria-hidden="true" />
+              <a href="mailto:correiamarta2@gmail.com" className="nav-link">correiamarta2@gmail.com</a>
             </div>
             <div className='summaryContact'>
-              <FontAwesomeIcon className='summaryContactIcon' icon={faGithub} />
-              <a href="https://github.com/martascorreia" target="_blank" className="nav-link">martascorreia</a>
+              <FontAwesomeIcon className='summaryContactIcon' icon={faGithub} aria-hidden="true" />
+              <a href="https://github.com/martascorreia" target="_blank" rel="noopener noreferrer" className="nav-link">martascorreia</a>
             </div>
             <div className='summaryContact'>
-              <FontAwesomeIcon className='summaryContactIcon' icon={faLinkedin} />
-              <a href="https://www.linkedin.com/in/martascorreia/" target="_blank" className="nav-link">martascorreia</a>
+              <FontAwesomeIcon className='summaryContactIcon' icon={faLinkedin} aria-hidden="true" />
+              <a href="https://www.linkedin.com/in/martascorreia/" target="_blank" rel="noopener noreferrer" className="nav-link">Marta Correia</a>
             </div>
             <div className='summaryContact'>
-              <FontAwesomeIcon className='summaryContactIcon' icon={faAddressCard} />
-              <a href="https://drive.google.com/file/d/15EoUGYet2FwR-E4l_aN6rwhvRtCpJInC/view?usp=sharing" target="_blank" className="nav-link"> curriculum vitae</a>
+              <FontAwesomeIcon className='summaryContactIcon' icon={faAddressCard} aria-hidden="true" />
+              <a href="https://drive.google.com/file/d/15EoUGYet2FwR-E4l_aN6rwhvRtCpJInC/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="nav-link">Curriculum vitae</a>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </details>
   );
 }
 export default Summary;

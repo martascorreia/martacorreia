@@ -1,20 +1,17 @@
 import React from 'react';
 import "../../../index.css"
 import "./Education.css"
-import "@fontsource/lexend-deca";
 import Entry from "../../../components/Entry/Entry"
 import EntryIdentification from "./../../../components/Entry/EntryIdentification"
 import fculLogo from "./../../../resources/images/fcul.png"
 import cambridgeLogo from "./../../../resources/images/cambridge.png"
 import { faCertificate, faList } from "@fortawesome/free-solid-svg-icons";
 
-function Education({ changeVisibility }) {
+function Education() {
   return (
-    <div className="Section" id="education">
-      <div id="titleSection" onClick={() => changeVisibility("educationID")}>
-        EDUCATION
-      </div>
-      <div id="section" className='educationID'>
+    <details className="Section" id="education" open>
+      <summary className="sectionTitle"><h2>EDUCATION</h2></summary>
+      <div className="sectionContent">
         <Entry
           identification={
             <EntryIdentification
@@ -37,7 +34,7 @@ function Education({ changeVisibility }) {
           ]}
         />
       </div>
-      <div id="section" className='educationID'>
+      <div className="sectionContent">
         <Entry
           identification={
             <EntryIdentification
@@ -48,18 +45,18 @@ function Education({ changeVisibility }) {
               hasSubEntries={false} />}
         />
       </div>
-      <div id="section" className='educationID'>
+      <div className="sectionContent">
         <Entry
           identification={
             <EntryIdentification
-              title={"Cambridge Certificate of Advanced English"}
+              title={"Cambridge Certificate of Advanced English, C1"}
               date={'Jul 2019'}
               logo={cambridgeLogo}
               institution={'Cambridge School Portugal'}
               hasSubEntries={false} />}
         />
       </div>
-    </div>
+    </details>
   );
 }
 export default Education;
