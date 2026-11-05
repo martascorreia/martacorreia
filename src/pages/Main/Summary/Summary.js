@@ -18,7 +18,7 @@ function Summary() {
           </div>
           <div className="summarySummary">
             <h2 className='summaryTextTitle'>Hi, welcome to my website :)</h2>
-            <p className='summaryText'> My name is Marta and I'm a Software Developer. I've always had a big passion for logical problems and arts,
+            <p className='summaryText'> My name is Marta and I'm a Software Engineer. I've always had a big passion for logical problems and arts,
               so I chose Computer Science to get a good mix of the two.
             </p>
           </div>
@@ -33,7 +33,7 @@ function Summary() {
             </div>
             <div className='summaryContact'>
               <FontAwesomeIcon className='summaryContactIcon' icon={faLinkedin} aria-hidden="true" />
-              <a href="https://www.linkedin.com/in/martascorreia/" target="_blank" rel="noopener noreferrer" className="nav-link">Marta Correia</a>
+              <a href="https://www.linkedin.com/in/martascorreia/" target="_blank" rel="noopener noreferrer" className="nav-link">martascorreia</a>
             </div>
             <div className='summaryContact'>
               <FontAwesomeIcon className='summaryContactIcon' icon={faAddressCard} aria-hidden="true" />
