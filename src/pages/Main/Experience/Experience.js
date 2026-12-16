@@ -91,8 +91,8 @@ function Experience() {
         <Entry
           identification={
             <EntryIdentification
-              title={"Student Reasearcher"}
-              date={'Set 2022 - Set 2024'}
+              title={"Student Researcher"}
+              date={'Sep 2022 - Sep 2024'}
               logo={lasigeLogo}
               institution={'LASIGE'}
               startDate={new Date("2022-09-15")}

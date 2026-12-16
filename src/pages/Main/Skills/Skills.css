@@ -1,42 +1,45 @@
-.skillsGrid {
+.skillsCard {
   box-sizing: border-box;
-  display: grid;
+  width: calc(100% - 16px);
+  margin: 4px 8px;
   text-align: left;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  width: 100%;
-  padding: 4px 8px;
-}
-
-.skillGroup {
-  box-sizing: border-box;
-  min-width: 0;
-  padding: 18px;
   background: var(--white);
   border: 1px solid var(--dark-grey);
   border-radius: 8px;
   box-shadow: 3px 4px var(--dark-grey);
 }
 
+.skillRow {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+}
+
+.skillRow + .skillRow {
+  border-top: 1px solid var(--light-grey);
+}
+
 .skillGroupHeading {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 12px;
 }
 
 .skillGroupHeading h3 {
   margin: 0;
   color: var(--darker-blue);
-  font-size: 17px;
+  font-size: 16px;
 }
 
 .skillIcon {
   display: grid;
   place-items: center;
-  flex: 0 0 32px;
-  width: 32px;
-  height: 32px;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  font-size: 14px;
   color: var(--white);
   background-color: var(--main-color);
   border-radius: 50%;
@@ -45,28 +48,26 @@
 .skillList {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 16px;
+  gap: 8px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .skillList li {
-  line-height: 1.6;
+  padding: 4px 12px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: var(--darker-blue);
+  background-color: var(--light-blue);
+  border-radius: 999px;
   overflow-wrap: break-word;
 }
 
-@media (max-width: 900px) {
-  .skillsGrid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-    padding: 4px 8px;
-  }
-}
-
-@media (max-width: 600px) {
-  .skillsGrid {
+@media (max-width: 700px) {
+  .skillRow {
     grid-template-columns: minmax(0, 1fr);
-    gap: 16px;
+    gap: 10px;
+    padding: 14px 16px;
   }
 }

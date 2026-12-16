@@ -16,7 +16,7 @@ function Education() {
           identification={
             <EntryIdentification
               title={"MSc Informatic Engineering"}
-              date={'Set 2020 - Jul 2021 / Set 2022 - Mar 2024'}
+              date={'Sep 2020 - Jul 2021 / Sep 2022 - Mar 2024'}
               logo={fculLogo}
               institution={'Faculty of Sciences, University of Lisbon'}
               hasSubEntries={false} />}
@@ -39,7 +39,7 @@ function Education() {
           identification={
             <EntryIdentification
               title={"BSc Informatic Engineering"}
-              date={'Set 2017 - Jul 2020'}
+              date={'Sep 2017 - Jul 2020'}
               logo={fculLogo}
               institution={'Faculty of Sciences, University of Lisbon'}
               hasSubEntries={false} />}
