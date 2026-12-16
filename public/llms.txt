@@ -1,0 +1,40 @@
+# Marta Correia
+
+> Frontend Engineer working with TypeScript, React, Angular, Web Components and headless CMSs. MSc in Informatics Engineering with a thesis on Web Augmented Reality for cultural heritage.
+
+Website: https://martascorreia.github.io/martacorreia/
+
+## Experience
+
+- **Frontend Engineer, Virtual Identity** (Nov 2025 - present): component-based development with reusable web components, Storyblok headless CMS, AWS systems management, and agentic engineering with Copilot and Claude, including MCP integrations. Scrum and Kanban.
+- **Full Stack Engineer, Accenture Portugal** (Nov 2021 - Oct 2025): full-stack web development with MongoDB, Express.js, React and Node.js; computer vision with Java, Python and OpenCV ORB; Java, JavaScript, Maven, PrimeFaces and Oracle SQL; Liferay, FreeMarker, HTML and CSS. Agile, Kanban and Waterfall.
+- **Student Researcher, LASIGE** (Sep 2022 - Sep 2024): Master's thesis research on Web Augmented Reality applied to cultural heritage.
+
+## Education
+
+- MSc in Informatics Engineering, Faculty of Sciences, University of Lisbon (2020 - 2024)
+- BSc in Informatics Engineering, Faculty of Sciences, University of Lisbon (2017 - 2020)
+- Cambridge Certificate of Advanced English, C1 (2019)
+
+## Skills
+
+- Programming languages: TypeScript, JavaScript, Java, Python, C, Haskell
+- Web technologies: React.js, Angular, Web Components, HTML, CSS, Vite, Storybook, Node.js, Express.js, PrimeFaces, Storyblok, Strapi, Statamic, Liferay, WordPress
+- Practices: Responsive Design, Web Accessibility (WCAG), SEO, Agile (Scrum, Kanban)
+- AI: Claude Code, GitHub Copilot, MCP (Model Context Protocol)
+- Tools & platforms: Git, Docker, AWS, Maven, Postman, Cucumber, JIRA, Figma, Android Studio, Blender, OpenCV
+- Databases: Oracle SQL, MongoDB, Firebase
+- XR: A-Frame, Three.js, AR.js, MindAR.js
+- Languages: Portuguese (native), English (C1)
+
+## Projects
+
+- [Monte dos Castelinhos WebAR](https://martascorreia.github.io/MonteDosCastelinhosWebAR/): web application with AR and VR experiences for the Monte dos Castelinhos archaeological site, the final case study of my Master's thesis. Built with React.js, A-Frame and Three.js. [Code](https://github.com/martascorreia/MonteDosCastelinhosWebAR), [Thesis](https://repositorio.ulisboa.pt/handle/10400.5/95457)
+- [Poster WebAR](https://martascorreia.github.io/posterWebAR/): WebAR experience that augments my thesis poster for the LASIGE Workshop 2024. Built with MindAR. [Code](https://github.com/martascorreia/posterWebAR)
+
+## Contact
+
+- Email: correiamarta2@gmail.com
+- GitHub: https://github.com/martascorreia
+- LinkedIn: https://www.linkedin.com/in/martascorreia/
+- CV: https://drive.google.com/file/d/15EoUGYet2FwR-E4l_aN6rwhvRtCpJInC/view?usp=sharing

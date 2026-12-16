@@ -14,7 +14,7 @@ function Summary() {
         <div className="summarySection">
           <div className="summaryProfile">
             <img src={profileImage} alt="Marta Correia" className='summaryImage' />
-            <p className='summaryName'>Marta Correia</p>
+            <h1 className='summaryName'>Marta Correia</h1>
           </div>
           <div className="summarySummary">
             <h2 className='summaryTextTitle'>Hi, welcome to my website :)</h2>
