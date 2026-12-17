@@ -98,7 +98,7 @@ function Experience() {
               startDate={new Date("2022-09-15")}
               endDate={new Date("2024-09-15")}
               hasSubEntries={false}
-              type={'Full-Time'} />}
+              type={'MSc thesis research'} />}
           description={"Student Researcher during my Master's thesis on Web Augmented Reality applied to Cultural Heritage."}
         />
       </div>

@@ -40,6 +40,8 @@ summary.sectionTitle{
   z-index: 10;
   border: 1px solid var(--dark-grey);
   cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 summary.sectionTitle::-webkit-details-marker {

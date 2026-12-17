@@ -175,6 +175,37 @@
   font-weight: normal;
 }
 
+.entryLinks{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entryLink{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 12px;
+  font-size: 0.85rem;
+  color: var(--darker-blue);
+  background-color: var(--light-blue);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: border-color 0.15s;
+
+  svg{
+    font-size: 0.7rem;
+  }
+}
+
+.entryLink:hover{
+  border-color: var(--main-color);
+}
+
 .entryText{
   justify-content: flex-start;
 }

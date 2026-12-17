@@ -26,6 +26,8 @@
   background: transparent;
   font-family: inherit;
   cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .header-link:hover{

@@ -2,8 +2,10 @@ import React from 'react';
 import "./Entry.css";
 import "../../index.css"
 import { formatTimeDuration } from '../../resources/Utils';
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
 
-const EntryIdentification = ({ logo, title, date, institution, type, startDate, endDate, hasSubEntries }) => {
+const EntryIdentification = ({ logo, title, date, institution, type, startDate, endDate, hasSubEntries, links }) => {
   if (startDate) {
     var timeDays = (((endDate ? endDate : Date.now()) - startDate) / 1000) / (60 * 60 * 24);
     var timeYears = Math.floor(timeDays / 365);
@@ -32,6 +34,17 @@ const EntryIdentification = ({ logo, title, date, institution, type, startDate, 
         <p className="entryType">
           {type ? type : ''}
         </p>
+        {links &&
+          <ul className="entryLinks">
+            {links.map(({ text, url }) => (
+              <li key={text}>
+                <a href={url} target="_blank" rel="noopener noreferrer" className="entryLink" aria-label={`${text} for ${title}`}>
+                  {text}
+                  <FontAwesomeIcon icon={faArrowUpRightFromSquare} aria-hidden="true" />
+                </a>
+              </li>
+            ))}
+          </ul>}
       </div>
     </div>
   );

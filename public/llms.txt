@@ -1,8 +1,9 @@
 # Marta Correia
 
-> Frontend Engineer working with TypeScript, React, Angular, Web Components and headless CMSs. MSc in Informatics Engineering with a thesis on Web Augmented Reality for cultural heritage.
+> Software Engineer with 5+ years of experience, based in Lisbon, Portugal, working remotely. Full-stack, currently focused on frontend: builds component-based web interfaces focused on performance, accessibility and agent readability, using TypeScript, React, Angular, Web Components and headless CMSs. MSc in Informatics Engineering with a thesis on Web Augmented Reality for cultural heritage.
 
 Website: https://martascorreia.github.io/martacorreia/
+Location: Lisbon, Portugal (remote)
 
 ## Experience
 
@@ -12,9 +13,9 @@ Website: https://martascorreia.github.io/martacorreia/
 
 ## Education
 
-- MSc in Informatics Engineering, Faculty of Sciences, University of Lisbon (2020 - 2024)
-- BSc in Informatics Engineering, Faculty of Sciences, University of Lisbon (2017 - 2020)
-- Cambridge Certificate of Advanced English, C1 (2019)
+- MSc in Informatics Engineering, Faculty of Sciences, University of Lisbon (Sep 2020 - Jul 2021, Sep 2022 - Mar 2024). [Certificate](https://drive.google.com/file/d/1MGDvahf0ComfMeWPtLYixdVPdqkxDsd-/view?usp=drive_link), [Thesis](https://repositorio.ulisboa.pt/handle/10400.5/95457)
+- BSc in Informatics Engineering, Faculty of Sciences, University of Lisbon (2017 - 2020). [Certificate](https://drive.google.com/file/d/1ZZJYNXP40RKA-8HUQIp6Mo1pmFNrW5iM/view?usp=drive_link)
+- Cambridge Certificate of Advanced English, C1 (2019). [Certificate](https://drive.google.com/file/d/1gijPy_8zQewjH00_woY4WFhrYmYwAd-E/view?usp=sharing)
 
 ## Skills
 
@@ -31,10 +32,11 @@ Website: https://martascorreia.github.io/martacorreia/
 
 - [Monte dos Castelinhos WebAR](https://martascorreia.github.io/MonteDosCastelinhosWebAR/): web application with AR and VR experiences for the Monte dos Castelinhos archaeological site, the final case study of my Master's thesis. Built with React.js, A-Frame and Three.js. [Code](https://github.com/martascorreia/MonteDosCastelinhosWebAR), [Thesis](https://repositorio.ulisboa.pt/handle/10400.5/95457)
 - [Poster WebAR](https://martascorreia.github.io/posterWebAR/): WebAR experience that augments my thesis poster for the LASIGE Workshop 2024. Built with MindAR. [Code](https://github.com/martascorreia/posterWebAR)
+- [This portfolio](https://martascorreia.github.io/martacorreia/): React site built for humans and AI agents. Prerendered for crawlers, with llms.txt, structured data (JSON-LD), and accessibility built in. [Code](https://github.com/martascorreia/martacorreia)
 
 ## Contact
 
 - Email: correiamarta2@gmail.com
 - GitHub: https://github.com/martascorreia
 - LinkedIn: https://www.linkedin.com/in/martascorreia/
-- CV: https://drive.google.com/file/d/15EoUGYet2FwR-E4l_aN6rwhvRtCpJInC/view?usp=sharing
+- CV: https://drive.google.com/file/d/1o9Vg7RyzoyZhvYzVgwKHrdgW8l9bt4ma/view?usp=sharing
